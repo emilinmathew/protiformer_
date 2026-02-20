@@ -1,0 +1,83 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Data files (large)
+*.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.mdb
+*.lmdb
+*.h5
+*.hdf5
+
+# Checkpoints
+checkpoints/
+checkpoint*/
+*.ckpt
+
+# Logs
+logs/
+*.log
+tensorboard/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Model cache (not src/models)
+.cache/
+/models/
+pretrained/
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project specific - ignore data files but allow data/README.md
+data/*
+!data/README.md
+outputs/
+results/
+graph_embeddings/
+pdb_cache/
+graph_cache/
